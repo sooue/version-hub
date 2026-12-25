@@ -1,5 +1,5 @@
 {
-  "latest": "2.81.2",
+  "latest": "2.81.3",
   "released": "2026-12-26",
-  "notes": "release: 内部処理の点検の残り27件を直した版 (v2.81.2 / Bridge v1.2.3)"
+  "notes": "Todo 一覧の表示位置と、日本語変換中の Esc・Enter を直す (v2.81.3)"
 }
